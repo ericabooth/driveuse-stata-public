@@ -15,6 +15,11 @@ Help file for {hi:driveuse}
 {phang}
 {bf:driveuse} {hline 2} Use datasets from Google Drive with cross-platform path handling
 
+{pstd}
+{bf:Retired.} This is version 1.0.2, the last one in this repository.
+{cmd:driveuse} is now maintained at
+{browse "https://github.com/texas-2036/driveuse-stata-public"} (version 2).
+
 
 {marker syntax}{...}
 {title:Syntax}
@@ -136,6 +141,6 @@ leading {cmd:~} is expanded.{p_end}
 
 {pstd}
 Eric A. Booth{break}
-Texas 2036{break}
+Sr Researcher, Texas 2036{break}
 Email: {browse "mailto:eric.a.booth@gmail.com":eric.a.booth@gmail.com}{break}
 GitHub: {browse "https://www.github.com/ericabooth":www.github.com/ericabooth}

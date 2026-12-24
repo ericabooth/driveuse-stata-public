@@ -9,12 +9,12 @@
 > net install driveuse, from("https://raw.githubusercontent.com/texas-2036/driveuse-stata-public/main/") replace force
 > ```
 >
-> Version 2 differs from the 1.0.2 code kept here in two ways that can affect
+> Version 2 differs from the 1.0.2 code kept here in four ways that can affect
 > existing do-files. On a Mac it uses only a Google Drive account folder that
-> ends in `@texas2036.org`, and it does not expand a leading `~` in a file
-> name. The rest of this page describes 1.0.2 and is kept for reference.
-
-(forked from @texas-2036 / texas2036.org)
+> ends in `@texas2036.org`. It does not expand a leading `~` in a file name. A
+> file name that contains spaces must be in double quotes. There must be a space
+> after `if`, as in `if (x == 1)`. The rest of this page describes 1.0.2 and is
+> kept for reference.
 
 `driveuse` is a Stata utility designed to simplify working with shared Google Drive folders across different operating systems. It acts as a wrapper for the standard `use` command but automatically resolves the local path to Google Drive, ensuring your do-files remain portable between macOS and Windows.
 
@@ -88,9 +88,10 @@ do "${myproj}/scripts/clean_data.do"
 - **1.0.2 (2026-11-09):** With several Google Drive accounts mounted, `driveuse` uses the one that holds the shared drive (it used to take the first `GoogleDrive-*` folder and set `$sf` to a path that did not exist). Windows probes every drive letter, `G:` first. A missing shared drive is an error even on a bare call. Returns `r(path)` and `r(file)`.
 - **1.0.1 (2026-11-09):** `if` and `in` now reach `use` instead of being read as part of the file name (they previously failed with r(601)); `driveuse using filename` works; `nolabel` is honoured; the macOS home folder comes from `HOME`; a leading `~` is expanded. The test battery now loads files through `using`, `if`, `in`, and `nolabel`.
 
-## Installation
+## Installing the retired version 1.0.2
 
-You can install `driveuse` directly from GitHub using the following Stata command:
+For current work, use the `net install` command at the top of this page. This
+command installs the retired 1.0.2:
 
 ```stata
 net install driveuse, from("https://raw.githubusercontent.com/ericabooth/driveuse-stata-public/main/") replace force
