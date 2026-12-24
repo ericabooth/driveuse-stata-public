@@ -6,7 +6,7 @@
 > rules, and a shared test suite. Install from there:
 >
 > ```stata
-> net install driveuse, from("https://raw.githubusercontent.com/texas-2036/driveuse-stata-public/main/") replace force
+> net install driveuse, from("https://raw.githubusercontent.com/texas-2036/driveuse-stata-public/main/") replace
 > ```
 >
 > Version 2 differs from the 1.0.2 code kept here in four ways that can affect
@@ -94,7 +94,7 @@ For current work, use the `net install` command at the top of this page. This
 command installs the retired 1.0.2:
 
 ```stata
-net install driveuse, from("https://raw.githubusercontent.com/ericabooth/driveuse-stata-public/main/") replace force
+net install driveuse, from("https://raw.githubusercontent.com/ericabooth/driveuse-stata-public/main/") replace
 discard
 which driveuse
 help driveuse
