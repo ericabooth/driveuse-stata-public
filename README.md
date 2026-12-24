@@ -85,8 +85,9 @@ do "${myproj}/scripts/clean_data.do"
 
 ## Changes
 
-- **1.0.2 (2026-11-09):** With several Google Drive accounts mounted, `driveuse` uses the one that holds the shared drive (it used to take the first `GoogleDrive-*` folder and set `$sf` to a path that did not exist). Windows probes every drive letter, `G:` first. A missing shared drive is an error even on a bare call. Returns `r(path)` and `r(file)`.
-- **1.0.1 (2026-11-09):** `if` and `in` now reach `use` instead of being read as part of the file name (they previously failed with r(601)); `driveuse using filename` works; `nolabel` is honoured; the macOS home folder comes from `HOME`; a leading `~` is expanded. The test battery now loads files through `using`, `if`, `in`, and `nolabel`.
+- **1.0.2** (2026-11-09): with several Google Drive accounts mounted, `driveuse` uses the one that has the shared drive. Windows searches every drive letter, `G:` first. A missing shared drive is an error, also on a bare call. Returns `r(path)` and `r(file)`.
+- **1.0.1** (2026-11-09): accepts `if`, `in`, `nolabel`, `using`, and a leading `~`.
+- **1.0.0** (2026-05-21): first public version.
 
 ## Installing the retired version 1.0.2
 

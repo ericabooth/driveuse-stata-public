@@ -125,15 +125,14 @@ These globals can be used to construct paths for other Stata commands like {help
 {title:Changes}
 
 {phang}1.0.2 (09nov2026): with several Google Drive accounts mounted,
-{cmd:driveuse} uses the one that holds the shared drive instead of the first
-{cmd:GoogleDrive-*} folder; Windows probes every drive letter, {cmd:G:} first;
-a missing shared drive is an error even on a bare call; {cmd:r(path)} and
-{cmd:r(file)} are returned.{p_end}
+{cmd:driveuse} uses the one that has the shared drive. Windows searches every
+drive letter, {cmd:G:} first. A missing shared drive is an error, also on a bare
+call. Returns {cmd:r(path)} and {cmd:r(file)}.{p_end}
 
-{phang}1.0.1 (09nov2026): {it:if} and {it:in} now reach {cmd:use} instead of being
-read as part of the file name; {cmd:driveuse using} {it:filename} works;
-{opt nolabel} is honoured; the macOS home folder comes from {cmd:HOME}; a
-leading {cmd:~} is expanded.{p_end}
+{phang}1.0.1 (09nov2026): accepts {it:if}, {it:in}, {opt nolabel}, {cmd:using}, and
+a leading {cmd:~}.{p_end}
+
+{phang}1.0.0 (21may2026): first public version.{p_end}
 
 
 {marker author}{...}

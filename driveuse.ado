@@ -6,19 +6,12 @@
 *!   driveuse using filename [if] [in] [, clear nolabel]
 *!   driveuse                          (only sets $driveuse and $sf)
 *!
-*! Changes:
-*!   1.0.2  09nov2026  with several Google Drive accounts mounted, use the
-*!                     one that holds the shared drive (it used to take the
-*!                     first GoogleDrive-* folder and set $sf to a path that
-*!                     did not exist); Windows probes every drive letter
-*!                     (G: first) instead of assuming G:; a missing shared
-*!                     drive is an error even on a bare call; returns
-*!                     r(path) (and r(file) after a load).
-*!   1.0.1  09nov2026  if/in are passed to -use- instead of being glued onto
-*!                     the file name; "driveuse using file" works; nolabel is
-*!                     honoured; macOS home comes from HOME; a leading ~ in
-*!                     the file name is expanded.
-*!   1.0.0  21may2026  first public version.
+*
+* Versions
+*   1.0.2  09nov2026  uses the Google Drive account that has the shared drive;
+*                     every drive letter on Windows; r(path) and r(file)
+*   1.0.1  09nov2026  if, in, nolabel, using, and a leading ~
+*   1.0.0  21may2026  first public version
 
 program define driveuse, rclass
     version 14
